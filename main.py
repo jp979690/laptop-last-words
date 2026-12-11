@@ -14,7 +14,8 @@ CAP = 120
 
 
 def last_words():
-    return " ".join(FRAGMENTS)
+    pieces = [piece.strip() for piece in FRAGMENTS if piece.strip()]
+    return " ".join(pieces)
 
 
 def main():
